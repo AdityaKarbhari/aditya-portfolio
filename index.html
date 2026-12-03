@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name – Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E6ECE1;--ink:#17231C;--muted:#4F5F55;--accent:#2B50FF;--line:#BFCABB;--on-accent:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101814;--ink:#E6EEE4;--muted:#9DB0A3;--accent:#8CA4FF;--line:#2A3A30;--on-accent:#101814;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101814;--ink:#E6EEE4;--muted:#9DB0A3;--accent:#8CA4FF;--line:#2A3A30;--on-accent:#101814;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.05rem;line-height:1.65}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header.top b{font-family:Syne,system-ui,sans-serif;font-weight:800}
+nav a{margin-left:20px;color:var(--ink);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.hero{padding:9vh 0 7vh}
+h1{font-family:Syne,system-ui,sans-serif;font-weight:800;font-size:clamp(3.2rem,15vw,9rem);line-height:.92;letter-spacing:-.03em;margin:0 0 28px}
+.hero p{font-size:clamp(1.15rem,3vw,1.5rem);max-width:30ch;margin:0 0 28px;line-height:1.4}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+section{padding:56px 0;border-top:2px solid var(--line)}
+h2{font-family:Syne,system-ui,sans-serif;font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 20px;letter-spacing:-.01em}
+.about{display:grid;gap:12px;max-width:62ch}
+.about p{margin:0}
+ul.work{list-style:none;margin:0;padding:0}
+ul.work li a{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:22px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;transition:padding .2s}
+ul.work li a:hover{padding-left:12px;color:var(--accent)}
+ul.work h3{margin:0;font-family:Syne,system-ui,sans-serif;font-size:1.5rem}
+ul.work span.yr{color:var(--muted);align-self:center}
+ul.work p{grid-column:1/-1;margin:0;color:var(--muted);max-width:58ch}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.skills li{border:2px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:500}
+.contact a.mail{font-family:Syne,system-ui,sans-serif;font-weight:800;font-size:clamp(1.4rem,6vw,3rem);color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:8px;overflow-wrap:anywhere}
+.contact a.mail:hover{color:var(--accent)}
+.links{display:flex;gap:20px;margin-top:20px;flex-wrap:wrap}
+.links a{color:var(--muted);font-weight:500}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}ul.work li a{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <b>YN</b>
+  <nav><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Your<br>Name</h1>
+  <p>I design and build clear, useful things for the web.</p>
+  <a class="btn" href="#work">See my work</a>
+</div>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="about">
+    <p>Hi, I’m Your Name. I’m a designer and developer who likes turning messy ideas into simple, friendly products.</p>
+    <p>I’ve worked on apps, websites and small tools, and I care most about how they feel to use. Outside of work I enjoy music, cricket and trying new food.</p>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <ul class="work">
+    <li><a href="#contact"><h3>Project One</h3><span class="yr">2026</span><p>A mobile app that helps people plan their week. I handled design and front-end code.</p></a></li>
+    <li><a href="#contact"><h3>Project Two</h3><span class="yr">2025</span><p>A website for a local business that doubled their online bookings.</p></a></li>
+    <li><a href="#contact"><h3>Project Three</h3><span class="yr">2024</span><p>A small tool for tracking daily habits, built as a weekend experiment.</p></a></li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>What I use</h2>
+  <ul class="skills">
+    <li>UI design</li><li>Figma</li><li>HTML and CSS</li><li>JavaScript</li><li>Python</li><li>React</li><li>User research</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s work together</h2>
+  <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+  <div class="links"><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Instagram</a></div>
+</section>
+
+<footer>© 2026 Your Name</footer>
+</div>
+</body>
+</html>
